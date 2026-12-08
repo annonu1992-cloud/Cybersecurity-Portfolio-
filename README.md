@@ -34,4 +34,12 @@ Activities Performed:
 
 Outcome:
 
+*Project Screenshots*
+
+![LAN Network Topology](Screenshot%202026-10-18%20210549.png)
+
+![Network Configuration](Screenshot%202026-10-19%20153050.png)
+
+
+
 Successfully simulated a functional LAN and verified communication between connected devices
