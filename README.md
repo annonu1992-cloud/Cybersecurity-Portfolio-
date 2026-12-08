@@ -1,3 +1,3 @@
-# Cybersecurity-Portfolio-
+# Cybersecurity Portfolio
 
-Cybersecurity professional focused on developing practical skills and applying cybersecurity knowledge through hands-on projects and real-world scenarios.
+Cybersecurity professional focused on developing practical skills in cybersecurity and compliance through hands-on projects.
